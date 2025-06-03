@@ -1,0 +1,14 @@
+2025-06-03 10:51:54.374 CST [14754] LOG:  starting PostgreSQL 12.0 on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, 64-bit
+2025-06-03 10:51:54.376 CST [14754] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2025-06-03 10:51:54.381 CST [14754] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2025-06-03 10:51:54.429 CST [14755] LOG:  database system was shut down at 2025-06-03 10:51:17 CST
+2025-06-03 10:51:54.434 CST [14754] LOG:  database system is ready to accept connections
+2025-06-03 10:58:30.603 CST [14809] ERROR:  table "restaurantphone" does not exist
+2025-06-03 10:58:30.603 CST [14809] STATEMENT:  DROP TABLE public.restaurantphone;
+2025-06-03 10:58:30.603 CST [14809] ERROR:  table "restaurantaddress" does not exist
+2025-06-03 10:58:30.603 CST [14809] STATEMENT:  DROP TABLE public.restaurantaddress;
+2025-06-03 10:58:30.604 CST [14809] ERROR:  table "addressphone" does not exist
+2025-06-03 10:58:30.604 CST [14809] STATEMENT:  DROP TABLE public.addressphone;
+2025-06-03 11:22:14.118 CST [16303] ERROR:  syntax error at or near "q" at character 1
+2025-06-03 11:22:14.118 CST [16303] STATEMENT:  q
+	;
